@@ -25,3 +25,13 @@ A Bash script to monitor the basic health of a Linux server.
 
 ## Author
 Hiruni Nisansala
+
+## Sample Output
+
+The script displays:
+- Hostname and current date
+- CPU information and usage
+- Memory usage
+- Disk usage
+
+Example:
