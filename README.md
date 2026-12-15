@@ -1,27 +1,27 @@
-# linux-serv
 # Linux Server Health Check 🚀
 
-## About
-This project checks the health of a Linux server using a Bash script.
+## Project Description
+A Bash script to monitor the basic health of a Linux server.
 
 ## Features
-- CPU information
-- Memory usage
-- Disk usage
+- Display hostname
+- Display current date and time
+- Check CPU information
+- Monitor CPU usage
+- Check memory usage
+- Check disk usage
 
 ## Technologies Used
-- Linux
+- Linux (Ubuntu)
 - Bash Scripting
 - Git
 - GitHub
 
 ## How to Run
-
-```bash
-chmod +x health_check.sh
-./health_check.sh
-```
+1. Clone the repository.
+2. Open the project folder.
+3. Run `chmod +x health_check.sh`
+4. Run `./health_check.sh`
 
 ## Author
 Hiruni Nisansala
-er-health-check
